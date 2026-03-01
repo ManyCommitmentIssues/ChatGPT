@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinematic Portfolio | Alex Nova</title>
+    <meta
+      name="description"
+      content="Moderne Scrollytelling-Portfolio-Website mit filmischen Übergängen und Scroll-Animationen."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#hero">AN</a>
+      <nav>
+        <a href="#story">Story</a>
+        <a href="#work">Projekte</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="panel hero panel--sticky" data-theme="light">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__content fade-in" data-speed="0.15">
+          <p class="eyebrow">Portfolio 2026</p>
+          <h1>
+            Ich erzähle digitale Geschichten,
+            <span>die sich wie ein Film anfühlen.</span>
+          </h1>
+          <p>
+            Design, Code und Motion verschmelzen zu immersiven Erlebnissen.
+          </p>
+          <a class="btn" href="#story">Trailer starten ↓</a>
+        </div>
+      </section>
+
+      <section id="story" class="panel story" data-theme="dark">
+        <div class="scene fade-in" data-speed="0.1">
+          <h2>Kapitel 01 — Das Setting</h2>
+          <p>
+            Jede Marke hat eine Dramaturgie. Ich finde den Rhythmus zwischen
+            Inhalt und Interaktion.
+          </p>
+        </div>
+        <div class="scene fade-in" data-speed="0.18">
+          <h2>Kapitel 02 — Der Konflikt</h2>
+          <p>
+            Komplexe Produkte brauchen Klarheit. Ich reduziere auf den Kern und
+            mache Bedeutung sichtbar.
+          </p>
+        </div>
+        <div class="scene fade-in" data-speed="0.26">
+          <h2>Kapitel 03 — Die Auflösung</h2>
+          <p>
+            Durch Motion und Storytelling entsteht ein roter Faden, der Nutzer
+            intuitiv führt.
+          </p>
+        </div>
+      </section>
+
+      <section id="work" class="panel projects" data-theme="light">
+        <article class="project card reveal">
+          <div class="project__meta">
+            <p class="eyebrow">Case 01</p>
+            <h3>Neon Commerce</h3>
+            <p>
+              Cinematic Produktseite mit scroll-synchronen Szenenwechseln und
+              34% längerer Verweildauer.
+            </p>
+          </div>
+          <div class="project__visual gradient-1"></div>
+        </article>
+
+        <article class="project card reveal">
+          <div class="project__meta">
+            <p class="eyebrow">Case 02</p>
+            <h3>Atlas Studio</h3>
+            <p>
+              Brand-Erlebnis mit Layer-Parallax, dynamischen Textblöcken und
+              präziser Motion-Hierarchie.
+            </p>
+          </div>
+          <div class="project__visual gradient-2"></div>
+        </article>
+
+        <article class="project card reveal">
+          <div class="project__meta">
+            <p class="eyebrow">Case 03</p>
+            <h3>Pulse Health</h3>
+            <p>
+              Data Storytelling mit animierten Charts und fokussierten
+              Micro-Transitions für Vertrauen.
+            </p>
+          </div>
+          <div class="project__visual gradient-3"></div>
+        </article>
+      </section>
+
+      <section id="contact" class="panel contact panel--sticky" data-theme="dark">
+        <div class="contact__glow" aria-hidden="true"></div>
+        <div class="contact__content fade-in" data-speed="0.12">
+          <p class="eyebrow">Finale</p>
+          <h2>Lass uns dein nächstes Kapitel bauen.</h2>
+          <p>
+            Ich helfe dir, aus einer Website ein Erlebnis zu machen.
+          </p>
+          <a class="btn btn--light" href="mailto:hello@alexnova.dev"
+            >Projekt anfragen</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
