@@ -1,0 +1,238 @@
+:root {
+  --bg-light: #eef2ff;
+  --bg-dark: #04060f;
+  --text-light: #f7f9ff;
+  --text-dark: #0b1224;
+  --accent: #7c5cff;
+  --accent-2: #5cf2ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: var(--text-dark);
+  background: var(--bg-light);
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0;
+  z-index: 999;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  box-shadow: 0 0 20px rgba(124, 92, 255, 0.8);
+}
+
+.site-header {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92vw, 1100px);
+  padding: 0.8rem 1rem;
+  border-radius: 999px;
+  backdrop-filter: blur(12px);
+  background: rgba(12, 17, 33, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo,
+.site-header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.panel {
+  min-height: 100vh;
+  padding: 8rem min(8vw, 7rem) 5rem;
+  position: relative;
+}
+
+.panel--sticky {
+  position: sticky;
+  top: 0;
+}
+
+.hero {
+  display: grid;
+  align-items: center;
+  color: var(--text-light);
+  isolation: isolate;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 20% 10%, #6f4dff 0%, transparent 40%),
+    radial-gradient(circle at 80% 20%, #2ad5ff 0%, transparent 35%),
+    linear-gradient(135deg, #070b17, #140828 65%, #0a1020);
+}
+
+.hero__content {
+  max-width: 760px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 5.5rem);
+  letter-spacing: -0.03em;
+}
+
+h1 span {
+  display: block;
+  color: var(--accent-2);
+}
+
+p {
+  line-height: 1.7;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  opacity: 0.75;
+  font-weight: 700;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(130deg, var(--accent), #9f7bff);
+  box-shadow: 0 12px 30px rgba(100, 83, 255, 0.4);
+}
+
+.story {
+  background: #050814;
+  color: var(--text-light);
+  display: grid;
+  align-content: center;
+  gap: 3rem;
+}
+
+.scene {
+  max-width: 780px;
+  margin-inline: auto;
+  padding: 1.6rem;
+  border-left: 3px solid rgba(92, 242, 255, 0.6);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.projects {
+  display: grid;
+  gap: 2.2rem;
+  align-content: center;
+  background: linear-gradient(180deg, #f5f7ff, #e6ebff);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 2rem;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 1.4rem;
+  padding: 1.3rem;
+  border: 1px solid rgba(14, 31, 88, 0.08);
+  box-shadow: 0 22px 45px rgba(15, 34, 90, 0.12);
+}
+
+.project__visual {
+  min-height: 220px;
+  border-radius: 1rem;
+}
+
+.gradient-1 {
+  background: linear-gradient(135deg, #5b56ff, #2ad5ff);
+}
+
+.gradient-2 {
+  background: linear-gradient(135deg, #ff5bbf, #ffc95a);
+}
+
+.gradient-3 {
+  background: linear-gradient(135deg, #18c7a2, #3556ff);
+}
+
+.contact {
+  color: var(--text-light);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: #02040a;
+  isolation: isolate;
+}
+
+.contact__glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 50% 30%, rgba(124, 92, 255, 0.5), transparent 45%);
+}
+
+.btn--light {
+  background: linear-gradient(130deg, #ffffff, #c9d5ff);
+  color: #11172b;
+}
+
+.fade-in,
+.reveal {
+  opacity: 0;
+  transform: translateY(24px) scale(0.98);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.in-view {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@media (max-width: 880px) {
+  .panel {
+    padding-top: 7rem;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header {
+    border-radius: 16px;
+    top: 0.6rem;
+  }
+}
